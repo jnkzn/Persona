@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Add this in your <head> -->
+    <link href="https://fonts.googleapis.com/css2?family=Aclonica&family=Khand:wght@700;900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+
+
+    <!-- JS runs after DOM is ready -->
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- audio control by js -->
+    <audio id="bg-audio" loop>
+        <source src="Tory Lanez - The Color Violet [Official Audio].mp3" type="audio/mpeg">
+        <source src="Tory Lanez - The Color Violet [Official Audio].mp3" type="audio/ogg">
+        <source src="Tory Lanez - The Color Violet [Official Audio].mp3" type="audio/wav">
+        Your browser does not support the audio element.
+    </audio>
+
+    <div class="background-container">
+
+        <!-- background video -->
+        <video autoplay muted playsinline id="bg-video">
+            <source src="p3r.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+
+        <!-- nav ui -->
+        <nav class="nav-wrapper">
+            <a href="landing.html">
+                 <div class="item menu">SYSTEM</div>
+            </a>
+
+                 <div class="item main-title">ABOUT ME</div>
+              
+            <a href="skills.html">
+                 <div class="item sub-item-1">SKILLS</div>
+            </a>     
+            
+                <div class="item secondary-title">DRAWINGS</div>
+
+                <div class="item sub-item-2">SOCIALS</div>
+
+                <div class="item sub-item-3">RESUME</div>
+        </nav>
+
+    </div>
+
+</body>
+</html>
